@@ -1,0 +1,304 @@
+
+
+<!DOCTYPE html>
+<html lang="en" class="undefined">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperial Lifestyle Magazine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              undefined: {
+                50: '#fafafa',
+                100: '#f5f5f5',
+                200: '#e5e5e5',
+                300: '#d4d4d4',
+                400: '#a3a3a3',
+                500: '#737373',
+                600: '#525252',
+                700: '#404040',
+                800: '#262626',
+                900: '#171717',
+              },
+              gold: '#D4AF37',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600;700&display=swap');
+      
+      body {
+        font-family: 'Montserrat', sans-serif;
+      }
+      
+      .playfair {
+        font-family: 'Playfair Display', serif;
+      }
+      
+      .hero-height {
+        height: 90vh;
+        min-height: 600px;
+      }
+      
+      .section-title {
+        position: relative;
+        display: inline-block;
+      }
+      
+      .section-title:after {
+        content: '';
+        position: absolute;
+        width: 60%;
+        height: 3px;
+        background: #D4AF37;
+        bottom: -8px;
+        left: 0;
+      }
+      
+      .grid-item {
+        transition: all 0.3s ease;
+      }
+      
+      .grid-item:hover {
+        transform: translateY(-5px);
+      }
+      
+      .undefined {
+        color-scheme: undefined;
+      }
+    </style>
+</head>
+<body class="bg-undefined-900 text-undefined-50">
+  <!-- Navigation -->
+  <nav class="fixed w-full z-50 bg-undefined-900/90 backdrop-blur-md border-b border-undefined-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-20 items-center">
+        <div class="flex-shrink-0 flex items-center">
+          <span class="playfair text-2xl font-bold text-gold">IMPERIAL</span>
+        </div>
+        <div class="hidden md:block">
+          <div class="ml-10 flex items-baseline space-x-8">
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Home</a>
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Collab & News</a>
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Brand Stories</a>
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Next Gen</a>
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Runway & Trends</a>
+            <a href="#" class="text-undefined-50 hover:text-gold px-3 py-2 text-sm font-medium">Imperial View</a>
+          </div>
+        </div>
+        <div class="flex items-center space-x-4">
+          <button class="bg-gold hover:bg-gold/90 text-undefined-900 px-4 py-2 rounded-md text-sm font-medium flex items-center">
+            <i data-feather="tiktok" class="w-4 h-4 mr-2"></i> Follow
+          </button>
+          <button id="theme-toggle" class="text-undefined-50 hover:text-gold">
+            <i data-feather="moon" id="theme-icon" class="w-5 h-5"></i>
+          </button>
+          <button class="md:hidden text-undefined-50 hover:text-gold">
+            <i data-feather="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-height relative overflow-hidden flex items-center">
+    <div class="absolute inset-0 bg-black/40 z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+      <div class="text-center">
+        <h1 class="playfair text-5xl md:text-7xl font-bold text-gold mb-4">IMPERIAL LIFESTYLE</h1>
+        <p class="text-xl md:text-2xl text-undefined-100 mb-8 max-w-3xl mx-auto">L'ispirazione per la nuova generazione</p>
+        <button class="bg-transparent border-2 border-gold text-gold hover:bg-gold hover:text-undefined-900 px-8 py-3 rounded-md text-lg font-medium transition-all duration-300">
+          Leggi ora <i data-feather="arrow-right" class="w-5 h-5 ml-2 inline"></i>
+        </button>
+      </div>
+    </div>
+    <video autoplay loop muted class="absolute inset-0 w-full h-full object-cover">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-walking-in-a-modern-building-15803-large.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- Featured Sections -->
+  <section class="py-20 bg-undefined-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title playfair text-3xl md:text-4xl font-bold mb-16">Le Nostre Rubriche</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Collab & News -->
+        <div class="grid-item bg-undefined-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl">
+          <div class="h-48 overflow-hidden">
+            <img src="http://static.photos/fashion/1024x576/1" alt="Collab & News" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="playfair text-xl font-bold mb-2">Collab & News</h3>
+            <p class="text-undefined-300 mb-4">Le collaborazioni più iconiche e le ultime novità dal mondo del lusso.</p>
+            <a href="#" class="text-gold hover:text-gold/80 font-medium flex items-center">
+              Esplora <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Brand Stories -->
+        <div class="grid-item bg-undefined-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl">
+          <div class="h-48 overflow-hidden">
+            <img src="http://static.photos/workspace/1024x576/2" alt="Brand Stories" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="playfair text-xl font-bold mb-2">Brand Stories</h3>
+            <p class="text-undefined-300 mb-4">Le storie dietro i marchi più influenti della moda e del design.</p>
+            <a href="#" class="text-gold hover:text-gold/80 font-medium flex items-center">
+              Esplora <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Next Gen -->
+        <div class="grid-item bg-undefined-700 rounded-lg overflow-hidden shadow-lg hover:shadow-xl">
+          <div class="h-48 overflow-hidden">
+            <img src="http://static.photos/people/1024x576/3" alt="Next Gen" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="playfair text-xl font-bold mb-2">Next Gen</h3>
+            <p class="text-undefined-300 mb-4">I giovani talenti che stanno ridefinendo il futuro della moda e dell'imprenditoria.</p>
+            <a href="#" class="text-gold hover:text-gold/80 font-medium flex items-center">
+              Esplora <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Articles -->
+  <section class="py-20 bg-undefined-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title playfair text-3xl md:text-4xl font-bold mb-16">Ultimi Articoli</h2>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Featured Article -->
+        <div class="lg:col-span-2 bg-undefined-800 rounded-lg overflow-hidden shadow-xl">
+          <div class="md:flex">
+            <div class="md:w-1/2">
+              <img src="http://static.photos/fashion/1200x630/4" alt="Featured Article" class="w-full h-full object-cover">
+            </div>
+            <div class="md:w-1/2 p-8">
+              <span class="text-gold text-sm font-medium">FEATURED</span>
+              <h3 class="playfair text-2xl md:text-3xl font-bold mt-2 mb-4">Nike x Skims: L'inaspettata collaborazione che sta facendo parlare tutto il mondo</h3>
+              <p class="text-undefined-300 mb-6">Un'analisi esclusiva della partnership che sta ridefinendo i confini tra sportswear e lingerie di lusso.</p>
+              <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-undefined-700 overflow-hidden mr-3">
+                  <img src="http://static.photos/people/200x200/5" alt="Author" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <p class="text-sm font-medium">Alessia Bianchi</p>
+                  <p class="text-xs text-undefined-400">2 giorni fa • 8 min read</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Other Articles -->
+        <div class="bg-undefined-800 rounded-lg overflow-hidden shadow-lg">
+          <div class="h-48 overflow-hidden">
+            <img src="http://static.photos/workspace/1024x576/6" alt="Article" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="playfair text-xl font-bold mb-2">Golden Goose: Da scarpe usate a status symbol</h3>
+            <p class="text-undefined-300 mb-4">Come un'idea controcorrente ha creato un impero del valore di milioni.</p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <div class="w-8 h-8 rounded-full bg-undefined-700 overflow-hidden mr-2">
+                  <img src="http://static.photos/people/200x200/7" alt="Author" class="w-full h-full object-cover">
+                </div>
+                <p class="text-xs font-medium">Marco Rossi</p>
+              </div>
+              <p class="text-xs text-undefined-400">5 giorni fa</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-undefined-800 rounded-lg overflow-hidden shadow-lg">
+          <div class="h-48 overflow-hidden">
+            <img src="http://static.photos/people/1024x576/8" alt="Article" class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="playfair text-xl font-bold mb-2">I 25 under 25 che stanno cambiando il fashion system</h3>
+            <p class="text-undefined-300 mb-4">Ritratti dei giovani innovatori che stanno scrivendo il futuro della moda.</p>
+            <div class="flex justify-between items-center">
+              <div class="flex items-center">
+                <div class="w-8 h-8 rounded-full bg-undefined-700 overflow-hidden mr-2">
+                  <img src="http://static.photos/people/200x200/9" alt="Author" class="w-full h-full object-cover">
+                </div>
+                <p class="text-xs font-medium">Giulia Verdi</p>
+              </div>
+              <p class="text-xs text-undefined-400">1 settimana fa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-20 bg-gold text-undefined-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="playfair text-3xl md:text-4xl font-bold mb-4">Unisciti alla Community Imperial</h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">Ricevi ispirazione, trend e storie esclusive direttamente nella tua inbox ogni mese.</p>
+      
+      <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+        <input type="email" placeholder="La tua email" class="flex-grow px-4 py-3 rounded-md border border-undefined-900 focus:outline-none focus:ring-2 focus:ring-undefined-900">
+        <button type="submit" class="bg-undefined-900 hover:bg-undefined-800 text-gold px-6 py-3 rounded-md font-medium transition-colors duration-300">
+          Iscriviti <i data-feather="send" class="w-4 h-4 ml-2 inline"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-undefined-800 text-undefined-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="playfair text-xl font-bold text-gold mb-4">IMPERIAL</h3>
+          <p class="mb-4">L'ispirazione per la nuova generazione di pensatori, creatori e leader.</p>
+          <div class="flex space-x-4">
+            <a href="#" class="text-undefined-300 hover:text-gold"><i data-feather="instagram"></i></a>
+            <a href="#" class="text-undefined-300 hover:text-gold"><i data-feather="twitter"></i></a>
+            <a href="#" class="text-undefined-300 hover:text-gold"><i data-feather="linkedin"></i></a>
+            <a href="#" class="text-undefined-300 hover:text-gold"><i data-feather="tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-undefined-100 uppercase tracking-wider mb-4">Rubriche</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-gold">Collab & News</a></li>
+            <li><a href="#" class="hover:text-gold">Brand Stories</a></li>
+            <li><a href="#" class="hover:text-gold">Next Gen</a></li>
+            <li><a href="#" class="hover:text-gold">Runway & Trends</a></li>
+            <li><a href="#" class="hover:text-gold">Imperial View</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-undefined-100 uppercase tracking-wider mb-4">Info</h4>
+          <ul class="space-y-2">
+            <li><a href="#" class="hover:text-gold">Chi Siamo</a></li>
+            <li><a href="#" class="hover:text-gold">Contatti</a></li>
+            <li><a href="#" class="hover:text-gold">Lavora con Noi</a></li>
+            <li><a href="#" class="hover:text-gold">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-gold">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-undefined-100
+</body>
+</html>
